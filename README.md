@@ -1,5 +1,5 @@
-[aguslr/docker-cups][1]
-=======================
+[podapod/cups][1]
+=================
 
 [![docker-pulls](https://img.shields.io/docker/pulls/aguslr/cups)](https://hub.docker.com/r/aguslr/cups) [![image-size](https://img.shields.io/docker/image-size/aguslr/cups/latest)](https://hub.docker.com/r/aguslr/cups)
 
@@ -54,13 +54,13 @@ Instead of pulling the image from a remote repository, you can build it locally:
 
 1. Clone the repository:
 
-       git clone https://github.com/aguslr/docker-cups.git
+       git clone https://github.com/podapod/cups.git
 
 2. Change into the newly created directory and use `docker-compose` to build and
    launch the container:
 
-       cd docker-cups && docker-compose up --build -d
+       cd cups && docker-compose up --build -d
 
 
-[1]: https://github.com/aguslr/docker-cups
+[1]: https://github.com/podapod/cups
 [2]: https://www.cups.org/
